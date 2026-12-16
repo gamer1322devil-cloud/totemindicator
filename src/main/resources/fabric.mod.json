@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "id": "totemindicator",
+  "version": "1.0.0",
+  "name": "Totem Indicator",
+  "description": "Shows a warning when you have no Totem of Undying in your offhand.",
+  "license": "MIT",
+  "environment": "client",
+  "entrypoints": {
+    "client": ["com.example.totemindicator.TotemIndicatorClient"]
+  },
+  "depends": {
+    "fabricloader": ">=0.19.5",
+    "minecraft": "~26.3",
+    "java": ">=25",
+    "fabric-api": "*"
+  }
+}
