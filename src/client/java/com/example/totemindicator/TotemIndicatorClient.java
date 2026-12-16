@@ -44,7 +44,7 @@ public class TotemIndicatorClient implements ClientModInitializer {
 
     private static void extract(GuiGraphicsExtractor g, DeltaTracker tracker) {
         Minecraft mc = Minecraft.getInstance();
-        if (!enabled || mc.player == null || mc.screen != null) return;
+        if (!enabled || mc.player == null) return;
         if (mc.player.isSpectator()) return;
         if (mc.player.getOffhandItem().is(Items.TOTEM_OF_UNDYING)) return;
 
@@ -73,4 +73,4 @@ public class TotemIndicatorClient implements ClientModInitializer {
         g.text(mc.font, title, x + 34, y + 7, 0xFFFF5555, true);
         g.text(mc.font, sub, x + 34, y + 19, 0xFFDDDDDD, true);
     }
-                }
+            }
